@@ -6,7 +6,7 @@ I'm now building the technical side in public, lab after lab.
 
 ## 🎯 Where I am
 
-- 🎓 Studying IT Systems and Networks Administrator – Infrastructure Support Technician (French RNCP level 5, EQF 5)
+- 🎓 Studying IT Systems and Networks Administrator , at O'CLOCK SCHOOL – Infrastructure Support Technician (French RNCP level 5, EQF 5)
 - 🧭 Path: IT support / infrastructure admin → cloud admin → **IAM / cloud security**
 - 🌍 Languages: French · English (B2) · Spanish (B2)
 - 📍 Based in France, **targeting roles in Spain**
