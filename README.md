@@ -36,7 +36,7 @@ Google IT Support · TryHackMe Pre Security · Cisco Networking Technician Path 
 | Linux badges | Unhatched | [Unhatched](https://www.credly.com/badges/bc1255fe-38c6-4fca-bc49-928b4a0c920f/public_url) |
 | Cisco Intro to Cybersecurity |Cisco Networking Academy | [Verify](https://www.credly.com/badges/29555a33-b860-47ed-8760-4f4ddf5d216b/public_url) |
 
-**In progress:**  AWS Identity and Access Management (IAM)→  · **Next:** SC-300 
+**In progress:**  Microsoft SC-900 Fundamentals Identity and Access Management (IAM)→  · **Next:** SC-300 
 
 ## 🤝 What I'm looking for
 
